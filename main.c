@@ -33,7 +33,7 @@ int main (int argc, char *argv[]) {
             cont = eliminarProductoFisico(producto, stock, precio, cont); 
         break;
         case 5:
-            buscarProducto(producto, stock, precio, cont); // <-- Llamada a la función
+            buscarProducto(producto, stock, precio, cont);
         break;
         default:
             printf("Opcion invalida\n");
